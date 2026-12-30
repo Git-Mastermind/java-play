@@ -1,4 +1,4 @@
-package com.java.TheatreManagement;
+package com.java.theatremanagement;
 
 public class Address {
     private int streetNumber;

@@ -1,4 +1,4 @@
-package com.java.TheaterManagement;
+package com.java.theatermanagement;
 
 public class TheaterManagementTester {
     public static void main(String args[]) {

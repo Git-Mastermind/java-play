@@ -1,4 +1,4 @@
-package com.java.TheaterManagement;
+package com.java.theatermanagement;
 
 import java.util.List;
 import java.util.ArrayList;

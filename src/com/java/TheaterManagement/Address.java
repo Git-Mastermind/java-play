@@ -1,4 +1,4 @@
-package com.java.TheaterManagement;
+package com.java.theatermanagement;
 
 public class Address {
     private String address;
