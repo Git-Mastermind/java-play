@@ -1,10 +1,10 @@
 package com.java.TheatreManagement;
 
 public class Address {
-    int streetNumber;
-    String ordinalDirection;
-    String streetSuffix;
-    String address;
+    private int streetNumber;
+    private String ordinalDirection;
+    private String streetSuffix;
+    public String address;
 
     public Address(int streetNumber, String ordinalDirection, String streetSuffix) {
         this.streetNumber = streetNumber;
