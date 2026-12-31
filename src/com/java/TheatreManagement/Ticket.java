@@ -23,5 +23,8 @@ public class Ticket {
     public String seat() {
         return this.seat;
     }
+    public boolean isChild() {
+        return this.isChild;
+    }
     
 }

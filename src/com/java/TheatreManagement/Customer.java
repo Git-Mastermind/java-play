@@ -18,8 +18,8 @@ public class Customer {
         return this.age;
     }
 
-    public Ticket buyTicket(String name, int age) {
-        Ticket ticket = theatre.processPayment(name, age);
+    public Ticket buyTicket() {
+        Ticket ticket = theatre.processPayment(this.name, this.age);
         return ticket;
     }
 }

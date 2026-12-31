@@ -15,7 +15,7 @@ public class Theatre {
     
 
     public Ticket processPayment(String name, int age) {
-        boolean isChild = age >= 18;
+        boolean isChild = age <= 18;
 
         String seat = "";
         
